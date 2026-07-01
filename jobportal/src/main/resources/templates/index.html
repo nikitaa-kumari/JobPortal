@@ -70,6 +70,8 @@
         </div>
 
     </nav>
+ </header>
+
     <section class="hero">
 
     <div class="hero-left">
@@ -89,13 +91,6 @@
             Discover thousands of opportunities from top companies.
 
         </p>
-
-    </div>
-
-    <div class="hero-right">
-
-        <img th:src="@{/images/hero.png}" alt="Hero">
-
     </div>
 
 </section>
@@ -198,6 +193,13 @@
 <!--================ LATEST JOBS ================-->
 
 <section class="jobs">
+     <div class="job-title">
+
+        <h2>Latest Job Openings</h2>
+
+        <a href="#">View All Jobs →</a>
+
+    </div>
     <div class="job-card">
 
     <div class="company-logo">
@@ -394,14 +396,9 @@
     </button>
 
 </div>
+</section>
 
-    <div class="job-title">
 
-        <h2>Latest Job Openings</h2>
-
-        <a href="#">View All Jobs →</a>
-
-    </div>
     <!-- ================= CATEGORIES ================= -->
 
 <section class="categories">
@@ -478,23 +475,37 @@
 </section>
 <!-- ================= FOOTER ================= -->
 
-<footer>
+<footer class="footer">
 
     <div class="footer-container">
 
-        <div class="footer-box">
+        <div class="footer-col">
 
-            <h2>JobPortal</h2>
+            <div class="footer-logo">
+                <i class="fa-solid fa-briefcase"></i>
+                <h2>JobPortal</h2>
+            </div>
 
             <p>
-
-                JobPortal helps thousands of job seekers connect with top companies and build successful careers.
-
+                JobPortal is your one-stop solution to find the best job opportunities
+                and build a successful career.
             </p>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fab fa-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+            </div>
 
         </div>
 
-        <div class="footer-box">
+        <div class="footer-col">
 
             <h3>For Job Seekers</h3>
 
@@ -508,7 +519,7 @@
 
         </div>
 
-        <div class="footer-box">
+        <div class="footer-col">
 
             <h3>For Employers</h3>
 
@@ -522,13 +533,13 @@
 
         </div>
 
-        <div class="footer-box">
+        <div class="footer-col">
 
             <h3>Company</h3>
 
             <a href="#">About Us</a>
 
-            <a href="#">Contact</a>
+            <a href="#">Contact Us</a>
 
             <a href="#">Privacy Policy</a>
 
@@ -536,39 +547,29 @@
 
         </div>
 
-        <div class="footer-box">
+        <div class="footer-col">
 
             <h3>Newsletter</h3>
 
             <p>
-
-                Subscribe for latest job updates.
-
+                Subscribe to get the latest job updates and career tips.
             </p>
 
-            <input
-                   type="email"
-                   placeholder="Enter your email">
+            <input type="email" placeholder="Enter your email">
 
-            <button>
-
-                Subscribe
-
-            </button>
+            <button>Subscribe</button>
 
         </div>
 
     </div>
 
-    <div class="copyright">
+    <div class="footer-bottom">
 
-        © 2026 JobPortal. All Rights Reserved.
+        © 2026 JobPortal. All rights reserved.
 
     </div>
 
 </footer>
-
-</header>
 
 </body>
 
