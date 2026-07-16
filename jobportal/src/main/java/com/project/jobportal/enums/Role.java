@@ -1,7 +1,7 @@
 package com.project.jobportal.enums;
 
 public enum Role {
-    ADMIN,
+    JOB_SEEKER,
     RECRUITER,
-    CANDIDATE
+    ADMIN
 }

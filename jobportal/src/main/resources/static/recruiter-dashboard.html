@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recruiter Dashboard</title>
+
+    <link rel="stylesheet" href="recruiter-dashboard.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-briefcase"></i>
+            <h2>JobPortal</h2>
+        </div>
+
+        <ul>
+
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-plus"></i>
+                <span>Post Job</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-briefcase"></i>
+                <span>My Jobs</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-users"></i>
+                <span>Applicants</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-star"></i>
+                <span>Shortlisted</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-envelope"></i>
+                <span>Messages</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-building"></i>
+                <span>Company Profile</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Reports</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </li>
+
+        </ul>
+
+        <button class="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+        </button>
+
+    </aside>
+
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header class="topbar">
+
+            <div>
+                <h1>Recruiter Dashboard</h1>
+                <p>Welcome back, Priya Sharma 👋</p>
+            </div>
+
+            <div class="top-right">
+
+                <button class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                </button>
+
+                <div class="profile">
+
+                    <img src="https://i.pravatar.cc/100?img=32" alt="Profile">
+
+                    <div>
+
+                        <h4>Priya Sharma</h4>
+                        <small>Recruiter</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- Stats -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <div class="icon purple">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+
+                <div>
+
+                    <h4>Total Jobs</h4>
+                    <h2>24</h2>
+                    <p>All Jobs Posted</p>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icon green">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </div>
+
+                <div>
+
+                    <h4>Active Jobs</h4>
+                    <h2>16</h2>
+                    <p>Currently Active</p>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icon blue">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+
+                <div>
+
+                    <h4>Total Applicants</h4>
+                    <h2>342</h2>
+                    <p>Across all jobs</p>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icon orange">
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <div>
+
+                    <h4>Shortlisted</h4>
+                    <h2>48</h2>
+                    <p>Qualified Candidates</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Charts -->
+
+        <section class="analytics">
+
+            <div class="chart-card">
+
+                <div class="title">
+                    <h3>Applications Overview</h3>
+                </div>
+
+                <div class="chart-placeholder">
+                    Line Chart Here
+                </div>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <div class="title">
+                    <h3>Application Status</h3>
+                </div>
+
+                <div class="chart-placeholder">
+                    Doughnut Chart Here
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Bottom -->
+
+        <section class="bottom-section">
+
+
+            <!-- Recent Applications -->
+
+            <div class="table-card">
+
+                <div class="title">
+                    <h3>Recent Applications</h3>
+                </div>
+
+                <table>
+
+                    <thead>
+
+                    <tr>
+
+                        <th>Candidate</th>
+                        <th>Job Title</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+
+                    </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                    <tr>
+
+                        <td>Rahul Verma</td>
+                        <td>Java Developer</td>
+                        <td>28 May</td>
+                        <td><span class="status applied">Applied</span></td>
+                        <td><button>View</button></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Sneha Kapoor</td>
+                        <td>UI/UX Designer</td>
+                        <td>27 May</td>
+                        <td><span class="status shortlist">Shortlisted</span></td>
+                        <td><button>View</button></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Aman Singh</td>
+                        <td>Backend Developer</td>
+                        <td>26 May</td>
+                        <td><span class="status interview">Interview</span></td>
+                        <td><button>View</button></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Neha Joshi</td>
+                        <td>QA Engineer</td>
+                        <td>25 May</td>
+                        <td><span class="status rejected">Rejected</span></td>
+                        <td><button>View</button></td>
+
+                    </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+
+            <!-- Top Jobs -->
+
+            <div class="top-jobs">
+
+                <div class="title">
+                    <h3>Top Performing Jobs</h3>
+                </div>
+
+                <div class="job-progress">
+
+                    <div>
+
+                        <span>Java Developer</span>
+                        <span>85 Applicants</span>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="fill w85"></div>
+                    </div>
+
+                </div>
+
+                <div class="job-progress">
+
+                    <div>
+
+                        <span>UI/UX Designer</span>
+                        <span>67 Applicants</span>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="fill w70"></div>
+                    </div>
+
+                </div>
+
+                <div class="job-progress">
+
+                    <div>
+
+                        <span>Backend Developer</span>
+                        <span>56 Applicants</span>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="fill w60"></div>
+                    </div>
+
+                </div>
+
+                <div class="job-progress">
+
+                    <div>
+
+                        <span>QA Engineer</span>
+                        <span>42 Applicants</span>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="fill w45"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

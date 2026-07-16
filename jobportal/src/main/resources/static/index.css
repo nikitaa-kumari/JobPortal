@@ -142,6 +142,10 @@ body{
     overflow:visible;
 
 }
+.navbar{
+    position: relative;
+    z-index: 9999;
+}
 .hero::before{
 
     content:"";

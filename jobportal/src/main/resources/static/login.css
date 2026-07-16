@@ -1,0 +1,145 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+    background:#F4F7FC;
+}
+
+.login-page{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+}
+
+.left-panel{
+    width:45%;
+    background:linear-gradient(135deg,#071B44,#5B42F3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.overlay{
+    width:450px;
+    height:450px;
+    border-radius:50%;
+    background:rgba(255,255,255,.05);
+    position:absolute;
+    right:-120px;
+    top:-100px;
+}
+
+.left-content{
+    width:80%;
+    color:white;
+    text-align:center;
+    z-index:2;
+}
+
+.left-content h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.left-content span{
+    color:#B794F4;
+}
+
+.left-content p{
+    margin-bottom:30px;
+    line-height:30px;
+}
+
+.left-content img{
+    width:420px;
+}
+
+.right-panel{
+    width:55%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.form-container{
+    width:450px;
+    background:white;
+    padding:45px;
+    border-radius:18px;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.form-container h2{
+    font-size:34px;
+    color:#071B44;
+}
+
+.form-container p{
+    margin:10px 0 30px;
+    color:#666;
+}
+
+.input-box{
+    margin-bottom:20px;
+}
+
+.input-box label{
+    display:block;
+    margin-bottom:8px;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.password-box{
+    position:relative;
+}
+
+.password-box i{
+    position:absolute;
+    right:18px;
+    top:45px;
+    cursor:pointer;
+}
+
+.login-btn{
+    width:100%;
+    padding:15px;
+    background:#5B42F3;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+.links{
+    margin-top:20px;
+    text-align:right;
+}
+
+.links a{
+    color:#5B42F3;
+    text-decoration:none;
+}
+
+.register-link{
+    margin-top:25px;
+    text-align:center;
+}
+
+.register-link a{
+    color:#5B42F3;
+    text-decoration:none;
+    font-weight:600;
+}
