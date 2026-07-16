@@ -14,8 +14,6 @@ const password = document.getElementById("password");
 
 const confirmPassword = document.getElementById("confirmPassword");
 
-const resume = document.getElementById("resume");
-
 const terms = document.getElementById("terms");
 
 const strengthBar = document.querySelector(".strength-bar");
@@ -200,36 +198,6 @@ form.addEventListener("submit", function (e) {
 
     }
 
-    // Resume Validation
-
-    if (resume.files.length == 0) {
-
-        alert("Please Upload Resume");
-
-        return;
-
-    }
-
-    const file = resume.files[0];
-
-    const allowed = [
-
-        "application/pdf",
-
-        "application/msword",
-
-        "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-
-    ];
-
-    if (!allowed.includes(file.type)) {
-
-        alert("Only PDF/DOC/DOCX Allowed");
-
-        return;
-
-    }
-
     // Terms
 
     if (!terms.checked) {
@@ -240,14 +208,14 @@ form.addEventListener("submit", function (e) {
 
     }
 
-    alert("Validation Successful");
+
 
     // =============================
     // REST API CALL (Later)
     // =============================
 
-    /*
-    fetch("http://localhost:8080/api/auth/register",{
+  
+    fetch("http://localhost:8080/register",{
 
         method:"POST",
 
@@ -272,7 +240,7 @@ form.addEventListener("submit", function (e) {
         })
 
     })
-    .then(res=>res.json())
+    .then(response=>response.text)
     .then(data=>{
 
         alert(data.message);
@@ -285,6 +253,6 @@ form.addEventListener("submit", function (e) {
         console.log(err);
 
     });
-    */
+  
 
 });

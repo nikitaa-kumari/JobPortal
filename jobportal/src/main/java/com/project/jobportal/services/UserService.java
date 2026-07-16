@@ -2,12 +2,12 @@ package com.project.jobportal.services;
 
 import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.stereotype.Component;
+import org.springframework.stereotype.Service;
 
 import com.project.jobportal.entities.User;
 import com.project.jobportal.repository.UserRepository;
 
-@Component
+@Service
 public class UserService {
 
     @Autowired
@@ -32,8 +32,9 @@ public class UserService {
         User user = null;
        // user =  list.stream().filter(e->e.getId()==id).findFirst().get();
 
-       user = this.userRepository.findById(id);
-        return user;
+       return this.userRepository.findById(id)
+             .orElseThrow(() -> new RuntimeException("User not found"));
+    
     }
 
     //adding the user
